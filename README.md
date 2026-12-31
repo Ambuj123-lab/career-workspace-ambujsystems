@@ -19,6 +19,7 @@
 [![M8ven Verified](https://m8ven.ai/badge/mcp/ambuj123-lab/career-workspace-ambujsystems?variant=verified)](https://m8ven.ai/mcp/ambuj123-lab/career-workspace-ambujsystems)
 [![Smithery Verified MCP](https://img.shields.io/badge/SMITHERY_MCP-VERIFIED_8_TOOLS-FF6000?style=for-the-badge&logoColor=white)](https://smithery.ai/servers/ambujonly761/covercraft-mcp)
 [![Measured by Faceabot](https://faceabot.com/badge/io.github.Ambuj123-lab/covercraft-mcp.svg)](https://faceabot.com/tools/io.github.Ambuj123-lab/covercraft-mcp)
+[![Works with ChatGPT and Claude](https://canmyaiuse.pages.dev/badge/io-github-ambuj123-lab-covercraft-mcp.svg?style=works)](https://canmyaiuse.pages.dev/s/io-github-ambuj123-lab-covercraft-mcp)
 [![Author Portfolio](https://img.shields.io/badge/PORTFOLIO-Ambuj_Tripathi-8B5CF6?style=for-the-badge)](https://ambuj-ai-portfolio.vercel.app/)
 
 <br/>
