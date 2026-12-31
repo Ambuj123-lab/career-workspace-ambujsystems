@@ -20,6 +20,7 @@
 [![Smithery Verified MCP](https://img.shields.io/badge/SMITHERY_MCP-VERIFIED_8_TOOLS-FF6000?style=for-the-badge&logoColor=white)](https://smithery.ai/servers/ambujonly761/covercraft-mcp)
 [![Measured by Faceabot](https://faceabot.com/badge/io.github.Ambuj123-lab/covercraft-mcp.svg)](https://faceabot.com/tools/io.github.Ambuj123-lab/covercraft-mcp)
 [![Works with ChatGPT and Claude](https://canmyaiuse.pages.dev/badge/io-github-ambuj123-lab-covercraft-mcp.svg?style=works)](https://canmyaiuse.pages.dev/s/io-github-ambuj123-lab-covercraft-mcp)
+[![AptLynx](https://aptlynx.net/badge/io.github.Ambuj123-lab/covercraft-mcp.svg)](https://aptlynx.net/servers/io.github.Ambuj123-lab/covercraft-mcp)
 [![Author Portfolio](https://img.shields.io/badge/PORTFOLIO-Ambuj_Tripathi-8B5CF6?style=for-the-badge)](https://ambuj-ai-portfolio.vercel.app/)
 
 <br/>
@@ -265,6 +266,123 @@ career-workspace-ambujsystems/
 ├── docker-compose.yml               # Multi-service local orchestrator
 └── README.md                        # Production Engineering Specification
 ```
+
+---
+
+## 🔌 Connect CoverCraft MCP (Zero-Install Remote Setup)
+
+> [!TIP]
+> **Live Remote MCP Endpoint (Streamable HTTP):**
+> ```text
+> https://career-workspace-ambujsystems.vercel.app/api/mcp
+> ```
+> Connect all **8 verified CoverCraft MCP tools** directly to your AI client, IDE, or API — zero local installation required.
+
+### ⚡ Quick-Connect CLI Commands
+
+**Claude Code**
+```bash
+claude mcp add --transport http covercraft-mcp https://career-workspace-ambujsystems.vercel.app/api/mcp
+```
+
+**Antigravity**
+```bash
+agy mcp add covercraft-mcp https://career-workspace-ambujsystems.vercel.app/api/mcp
+```
+
+### 🖥️ Desktop & Web Connectors
+
+| Client | Setup Path |
+| :--- | :--- |
+| **Claude Desktop** | `Settings → Connectors → Add custom connector`, and paste the URL: `https://career-workspace-ambujsystems.vercel.app/api/mcp` |
+| **ChatGPT** | `Settings → Apps & Connectors → Advanced settings`: turn on **Developer mode**, then **Create a connector** and paste the URL: `https://career-workspace-ambujsystems.vercel.app/api/mcp` *(availability varies by plan)* |
+
+### 🧩 IDE & CLI Config Files
+
+<details>
+<summary><b>Codex (<code>config.toml</code>)</b></summary>
+
+```toml
+[mcp_servers.covercraft-mcp]
+url = "https://career-workspace-ambujsystems.vercel.app/api/mcp"
+```
+
+</details>
+
+<details>
+<summary><b>Gemini CLI</b></summary>
+
+```json
+{
+  "mcpServers": {
+    "covercraft-mcp": {
+      "httpUrl": "https://career-workspace-ambujsystems.vercel.app/api/mcp"
+    }
+  }
+}
+```
+
+</details>
+
+<details>
+<summary><b>Cursor</b></summary>
+
+```json
+{
+  "mcpServers": {
+    "covercraft-mcp": {
+      "url": "https://career-workspace-ambujsystems.vercel.app/api/mcp"
+    }
+  }
+}
+```
+
+</details>
+
+<details>
+<summary><b>VS Code</b></summary>
+
+```json
+{
+  "servers": {
+    "covercraft-mcp": {
+      "type": "http",
+      "url": "https://career-workspace-ambujsystems.vercel.app/api/mcp"
+    }
+  }
+}
+```
+
+</details>
+
+### 🔗 API Tool Definitions
+
+<details>
+<summary><b>OpenAI API (Responses tools)</b></summary>
+
+```json
+{
+  "type": "mcp",
+  "server_label": "covercraft-mcp",
+  "server_url": "https://career-workspace-ambujsystems.vercel.app/api/mcp",
+  "require_approval": "always"
+}
+```
+
+</details>
+
+<details>
+<summary><b>Grok (xAI API tools)</b></summary>
+
+```json
+{
+  "type": "mcp",
+  "server_label": "covercraft-mcp",
+  "server_url": "https://career-workspace-ambujsystems.vercel.app/api/mcp"
+}
+```
+
+</details>
 
 ---
 
