@@ -21,6 +21,7 @@
 [![Measured by Faceabot](https://faceabot.com/badge/io.github.Ambuj123-lab/covercraft-mcp.svg)](https://faceabot.com/tools/io.github.Ambuj123-lab/covercraft-mcp)
 [![Works with ChatGPT and Claude](https://canmyaiuse.pages.dev/badge/io-github-ambuj123-lab-covercraft-mcp.svg?style=works)](https://canmyaiuse.pages.dev/s/io-github-ambuj123-lab-covercraft-mcp)
 [![AptLynx](https://aptlynx.net/badge/io.github.Ambuj123-lab/covercraft-mcp.svg)](https://aptlynx.net/servers/io.github.Ambuj123-lab/covercraft-mcp)
+[![MCP Queen grade](https://mcpqueen.com/badge/io.github.Ambuj123-lab/covercraft-mcp.svg)](https://www.mcpqueen.com/s/io.github.Ambuj123-lab/covercraft-mcp)
 [![Author Portfolio](https://img.shields.io/badge/PORTFOLIO-Ambuj_Tripathi-8B5CF6?style=for-the-badge)](https://ambuj-ai-portfolio.vercel.app/)
 
 <br/>
